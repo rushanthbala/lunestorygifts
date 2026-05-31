@@ -1,0 +1,1470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lunestory Gifts — We Turn Your Memories Into Moonlit Stories</title>
+<meta name="description" content="Lunestory Gifts creates luxury personalized gifts — Custom Moon Phase Prints, Custom Magazines, and Anime Story Books. Order on WhatsApp for a bespoke gifting experience.">
+<meta name="keywords" content="custom gifts, personalized gifts, moon phase print, custom magazine, anime story book, luxury gifts Sri Lanka">
+<link rel="canonical" href="https://lunestorygifts.com/">
+<meta property="og:title" content="Lunestory Gifts — We Turn Your Memories Into Moonlit Stories">
+<meta property="og:description" content="Luxury personalized gifts crafted from your memories. Moon Phase Prints, Custom Magazines & Anime Story Books. Order via WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lunestorygifts.com/">
+<meta property="og:image" content="https://lunestorygifts.com/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Lunestory Gifts — Moonlit Personalized Gifts">
+<meta name="twitter:description" content="We turn your memories into moonlit stories. Custom Moon Prints, Magazines & Anime Books.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Store",
+  "name": "Lunestory Gifts",
+  "description": "Luxury personalized gifts — Custom Moon Phase Prints, Custom Magazines, and Anime Story Books.",
+  "url": "https://lunestorygifts.com",
+  "telephone": "+94751711215",
+  "address": {"@type": "PostalAddress", "addressCountry": "LK"},
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Personalized Gifts",
+    "itemListElement": [
+      {"@type": "Offer", "itemOffered": {"@type": "Product", "name": "Custom Moon Phase Print"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Product", "name": "Custom Magazine (Lunestory Edition)"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Product", "name": "Custom Anime Story Book"}}
+    ]
+  }
+}
+</script>
+<style>
+  :root {
+    --ivory: #F5F2E8;
+    --gold: #D8C28A;
+    --gold-light: #EDD99E;
+    --gold-dark: #B8A26A;
+    --lavender: #A79AD6;
+    --lavender-light: #C4B9E8;
+    --deep: #1A1A2E;
+    --deep2: #16213E;
+    --deep3: #0F0F23;
+    --text-light: #F5F2E8;
+    --text-muted: rgba(245,242,232,0.6);
+    --glass: rgba(255,255,255,0.04);
+    --glass-border: rgba(216,194,138,0.15);
+    --serif: 'Cormorant Garamond', Georgia, serif;
+    --sans: 'Jost', system-ui, sans-serif;
+  }
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;font-size:16px}
+  body{
+    background:#0F0F23;
+    color:var(--ivory);
+    font-family:var(--sans);
+    font-weight:300;
+    overflow-x:hidden;
+    cursor:none;
+  }
+  ::selection{background:rgba(167,154,214,0.3);color:var(--ivory)}
+  ::-webkit-scrollbar{width:4px}
+  ::-webkit-scrollbar-track{background:var(--deep3)}
+  ::-webkit-scrollbar-thumb{background:var(--gold);border-radius:2px}
+
+  /* ─── CURSOR ─── */
+  #cursor{
+    position:fixed;width:12px;height:12px;
+    background:var(--gold);border-radius:50%;
+    pointer-events:none;z-index:9999;
+    transform:translate(-50%,-50%);
+    transition:transform 0.1s,width 0.3s,height 0.3s,background 0.3s;
+    mix-blend-mode:difference;
+  }
+  #cursor-trail{
+    position:fixed;width:36px;height:36px;
+    border:1px solid rgba(216,194,138,0.4);border-radius:50%;
+    pointer-events:none;z-index:9998;
+    transform:translate(-50%,-50%);
+    transition:transform 0.15s ease-out,width 0.4s,height 0.4s,border-color 0.3s;
+  }
+  body:hover #cursor{opacity:1}
+  a:hover~#cursor,button:hover~#cursor{width:24px;height:24px}
+
+  /* ─── LOADER ─── */
+  #loader{
+    position:fixed;inset:0;z-index:10000;
+    background:var(--deep3);
+    display:flex;flex-direction:column;align-items:center;justify-content:center;
+    transition:opacity 0.8s ease, visibility 0.8s;
+  }
+  #loader.hidden{opacity:0;visibility:hidden}
+  .loader-moon{
+    width:80px;height:80px;border-radius:50%;
+    background:radial-gradient(circle at 35% 35%, var(--gold-light), var(--gold-dark));
+    box-shadow:0 0 60px rgba(216,194,138,0.4),0 0 120px rgba(216,194,138,0.15);
+    animation:moonPulse 1.5s ease-in-out infinite;
+    margin-bottom:32px;
+  }
+  @keyframes moonPulse{0%,100%{transform:scale(1);box-shadow:0 0 60px rgba(216,194,138,0.4)}50%{transform:scale(1.06);box-shadow:0 0 100px rgba(216,194,138,0.6)}}
+  .loader-text{
+    font-family:var(--serif);font-size:1.2rem;letter-spacing:0.3em;
+    color:var(--gold);text-transform:uppercase;
+    animation:fadeInUp 0.6s ease 0.3s both;
+  }
+  .loader-bar{
+    width:120px;height:1px;background:rgba(216,194,138,0.2);
+    margin-top:20px;overflow:hidden;
+  }
+  .loader-progress{
+    height:100%;background:var(--gold);
+    animation:loadProgress 2s ease forwards;
+  }
+  @keyframes loadProgress{0%{width:0}100%{width:100%}}
+
+  /* ─── STARS ─── */
+  #stars-canvas{position:fixed;inset:0;z-index:0;pointer-events:none}
+
+  /* ─── NAV ─── */
+  nav{
+    position:fixed;top:0;left:0;right:0;z-index:1000;
+    padding:24px 5%;
+    display:flex;align-items:center;justify-content:space-between;
+    transition:background 0.4s,padding 0.4s,backdrop-filter 0.4s;
+  }
+  nav.scrolled{
+    background:rgba(15,15,35,0.85);
+    backdrop-filter:blur(24px);
+    padding:16px 5%;
+    border-bottom:1px solid var(--glass-border);
+  }
+  .nav-logo{
+    font-family:var(--serif);font-size:1.6rem;font-weight:300;
+    color:var(--ivory);text-decoration:none;letter-spacing:0.05em;
+  }
+  .nav-logo span{color:var(--gold)}
+  .nav-links{display:flex;gap:36px;list-style:none}
+  .nav-links a{
+    color:var(--text-muted);text-decoration:none;font-size:0.8rem;
+    letter-spacing:0.12em;text-transform:uppercase;
+    transition:color 0.3s;position:relative;
+  }
+  .nav-links a::after{
+    content:'';position:absolute;bottom:-4px;left:0;width:0;height:1px;
+    background:var(--gold);transition:width 0.3s;
+  }
+  .nav-links a:hover{color:var(--gold)}
+  .nav-links a:hover::after{width:100%}
+  .nav-cta{
+    background:transparent;border:1px solid var(--gold);
+    color:var(--gold);padding:10px 24px;font-family:var(--sans);
+    font-size:0.75rem;letter-spacing:0.15em;text-transform:uppercase;
+    cursor:none;transition:background 0.3s,color 0.3s;text-decoration:none;
+    border-radius:1px;
+  }
+  .nav-cta:hover{background:var(--gold);color:var(--deep3)}
+  .hamburger{display:none;flex-direction:column;gap:5px;cursor:none;background:none;border:none;padding:4px}
+  .hamburger span{width:24px;height:1px;background:var(--ivory);transition:all 0.3s;display:block}
+  .mobile-nav{
+    display:none;position:fixed;inset:0;z-index:999;
+    background:rgba(10,10,25,0.97);backdrop-filter:blur(20px);
+    flex-direction:column;align-items:center;justify-content:center;gap:36px;
+  }
+  .mobile-nav.open{display:flex}
+  .mobile-nav a{
+    font-family:var(--serif);font-size:2rem;color:var(--ivory);
+    text-decoration:none;letter-spacing:0.05em;
+    transition:color 0.3s;
+  }
+  .mobile-nav a:hover{color:var(--gold)}
+  .mobile-close{
+    position:absolute;top:28px;right:5%;
+    background:none;border:none;color:var(--ivory);
+    font-size:1.8rem;cursor:none;
+  }
+
+  /* ─── PAGES ─── */
+  .page{display:none;min-height:100vh;position:relative;z-index:1}
+  .page.active{display:block}
+
+  /* ─── HOME ─── */
+  .hero{
+    min-height:100vh;display:flex;align-items:center;justify-content:center;
+    position:relative;overflow:hidden;padding:120px 5% 80px;text-align:center;
+  }
+  .hero-moon{
+    position:absolute;top:50%;left:50%;
+    transform:translate(-50%,-50%);
+    width:min(600px,80vw);height:min(600px,80vw);
+    border-radius:50%;
+    background:radial-gradient(circle at 38% 38%,
+      rgba(216,194,138,0.12) 0%,
+      rgba(167,154,214,0.06) 40%,
+      transparent 70%);
+    animation:moonFloat 8s ease-in-out infinite;
+    pointer-events:none;
+  }
+  .hero-moon::before{
+    content:'';position:absolute;inset:-2px;border-radius:50%;
+    border:1px solid rgba(216,194,138,0.12);
+    animation:ringPulse 4s ease-in-out infinite;
+  }
+  .hero-moon::after{
+    content:'';position:absolute;inset:-40px;border-radius:50%;
+    border:1px solid rgba(216,194,138,0.05);
+    animation:ringPulse 4s ease-in-out 1s infinite;
+  }
+  @keyframes moonFloat{0%,100%{transform:translate(-50%,-50%) scale(1)}50%{transform:translate(-50%,-52%) scale(1.02)}}
+  @keyframes ringPulse{0%,100%{opacity:0.5;transform:scale(1)}50%{opacity:1;transform:scale(1.03)}}
+  .hero-content{position:relative;z-index:2;max-width:800px}
+  .hero-eyebrow{
+    font-size:0.7rem;letter-spacing:0.4em;text-transform:uppercase;
+    color:var(--gold);margin-bottom:24px;
+    animation:fadeInUp 0.8s ease both;
+  }
+  .hero-title{
+    font-family:var(--serif);font-size:clamp(3rem,8vw,6rem);
+    font-weight:300;line-height:1.1;color:var(--ivory);
+    margin-bottom:24px;animation:fadeInUp 0.8s ease 0.15s both;
+  }
+  .hero-title em{color:var(--gold);font-style:italic}
+  .hero-sub{
+    font-size:1rem;color:var(--text-muted);line-height:1.8;
+    max-width:500px;margin:0 auto 48px;
+    animation:fadeInUp 0.8s ease 0.3s both;
+    letter-spacing:0.02em;
+  }
+  .hero-actions{
+    display:flex;gap:16px;justify-content:center;flex-wrap:wrap;
+    animation:fadeInUp 0.8s ease 0.45s both;
+  }
+  .btn-primary{
+    background:var(--gold);color:var(--deep3);
+    padding:14px 36px;border:none;font-family:var(--sans);
+    font-size:0.78rem;letter-spacing:0.15em;text-transform:uppercase;
+    cursor:none;transition:background 0.3s,transform 0.2s,box-shadow 0.3s;
+    border-radius:1px;text-decoration:none;font-weight:500;
+  }
+  .btn-primary:hover{background:var(--gold-light);transform:translateY(-2px);box-shadow:0 8px 32px rgba(216,194,138,0.3)}
+  .btn-ghost{
+    background:transparent;color:var(--ivory);
+    padding:14px 36px;border:1px solid rgba(245,242,232,0.25);
+    font-family:var(--sans);font-size:0.78rem;letter-spacing:0.15em;text-transform:uppercase;
+    cursor:none;transition:border-color 0.3s,color 0.3s,transform 0.2s;
+    border-radius:1px;text-decoration:none;font-weight:400;
+  }
+  .btn-ghost:hover{border-color:var(--gold);color:var(--gold);transform:translateY(-2px)}
+  .hero-scroll{
+    position:absolute;bottom:40px;left:50%;transform:translateX(-50%);
+    display:flex;flex-direction:column;align-items:center;gap:8px;
+    color:var(--text-muted);font-size:0.65rem;letter-spacing:0.2em;text-transform:uppercase;
+    animation:fadeInUp 0.8s ease 0.8s both;
+  }
+  .scroll-line{width:1px;height:40px;background:linear-gradient(to bottom,var(--gold),transparent);animation:scrollAnim 2s ease-in-out infinite}
+  @keyframes scrollAnim{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1)}100%{transform:scaleY(0);transform-origin:bottom}}
+  @keyframes fadeInUp{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
+
+  /* ─── SECTIONS ─── */
+  section{padding:120px 5%}
+  .section-eyebrow{
+    font-size:0.65rem;letter-spacing:0.4em;text-transform:uppercase;
+    color:var(--gold);margin-bottom:16px;text-align:center;
+  }
+  .section-title{
+    font-family:var(--serif);font-size:clamp(2rem,5vw,3.5rem);
+    font-weight:300;text-align:center;line-height:1.2;
+    margin-bottom:16px;color:var(--ivory);
+  }
+  .section-title em{color:var(--gold);font-style:italic}
+  .section-sub{
+    text-align:center;color:var(--text-muted);
+    max-width:520px;margin:0 auto 64px;
+    line-height:1.8;font-size:0.9rem;
+  }
+  .divider{width:60px;height:1px;background:var(--gold);margin:24px auto}
+
+  /* ─── WHY US ─── */
+  .why-grid{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:2px;max-width:1200px;margin:0 auto;
+  }
+  .why-card{
+    padding:48px 40px;background:var(--glass);
+    border:1px solid var(--glass-border);
+    transition:background 0.4s,border-color 0.4s,transform 0.3s;
+    position:relative;overflow:hidden;
+  }
+  .why-card::before{
+    content:'';position:absolute;inset:0;
+    background:radial-gradient(circle at 80% 20%,rgba(216,194,138,0.06),transparent 60%);
+    opacity:0;transition:opacity 0.4s;
+  }
+  .why-card:hover{background:rgba(255,255,255,0.06);border-color:rgba(216,194,138,0.3);transform:translateY(-4px)}
+  .why-card:hover::before{opacity:1}
+  .why-icon{font-size:2rem;margin-bottom:24px;display:block}
+  .why-card h3{font-family:var(--serif);font-size:1.4rem;font-weight:400;margin-bottom:12px;color:var(--ivory)}
+  .why-card p{color:var(--text-muted);font-size:0.85rem;line-height:1.8}
+
+  /* ─── PRODUCTS ─── */
+  .products-grid{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:32px;max-width:1200px;margin:0 auto;
+  }
+  .product-card{
+    background:var(--glass);border:1px solid var(--glass-border);
+    overflow:hidden;transition:transform 0.4s,box-shadow 0.4s;
+    position:relative;cursor:none;border-radius:2px;
+    transform-style:preserve-3d;
+  }
+  .product-card:hover{transform:translateY(-8px);box-shadow:0 24px 60px rgba(0,0,0,0.4),0 0 40px rgba(216,194,138,0.08)}
+  .product-img{
+    height:320px;overflow:hidden;position:relative;
+    background:linear-gradient(135deg, var(--deep2), var(--deep3));
+  }
+  .product-img-inner{
+    width:100%;height:100%;display:flex;align-items:center;justify-content:center;
+    transition:transform 0.6s ease;font-size:5rem;
+    background:radial-gradient(circle at 50% 50%,rgba(216,194,138,0.1),transparent 60%);
+  }
+  .product-card:hover .product-img-inner{transform:scale(1.05)}
+  .product-badge{
+    position:absolute;top:20px;left:20px;
+    background:var(--gold);color:var(--deep3);
+    font-size:0.6rem;letter-spacing:0.2em;text-transform:uppercase;
+    padding:5px 12px;font-weight:500;
+  }
+  .product-body{padding:32px}
+  .product-category{font-size:0.65rem;letter-spacing:0.3em;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
+  .product-name{font-family:var(--serif);font-size:1.6rem;font-weight:300;margin-bottom:12px;line-height:1.2}
+  .product-desc{color:var(--text-muted);font-size:0.85rem;line-height:1.7;margin-bottom:24px}
+  .product-price{font-family:var(--serif);font-size:1.1rem;color:var(--gold);margin-bottom:20px}
+  .product-price span{font-size:0.7rem;color:var(--text-muted);font-family:var(--sans);margin-left:6px}
+  .btn-wa{
+    width:100%;padding:14px;background:transparent;
+    border:1px solid var(--gold);color:var(--gold);
+    font-family:var(--sans);font-size:0.75rem;letter-spacing:0.15em;text-transform:uppercase;
+    cursor:none;transition:background 0.3s,color 0.3s;display:flex;align-items:center;justify-content:center;gap:10px;
+    border-radius:1px;text-decoration:none;
+  }
+  .btn-wa:hover{background:var(--gold);color:var(--deep3)}
+  .btn-wa svg{width:18px;height:18px}
+
+  /* ─── HOW IT WORKS ─── */
+  .how-steps{
+    display:flex;gap:0;max-width:1100px;margin:0 auto;
+    position:relative;flex-wrap:wrap;
+  }
+  .how-steps::before{
+    content:'';position:absolute;top:36px;left:calc(10% + 36px);
+    right:calc(10% + 36px);height:1px;
+    background:linear-gradient(to right,var(--gold),rgba(167,154,214,0.5),var(--gold));
+  }
+  .how-step{
+    flex:1;min-width:200px;text-align:center;padding:0 24px;
+    position:relative;
+  }
+  .step-num{
+    width:72px;height:72px;border-radius:50%;
+    border:1px solid var(--gold);
+    display:flex;align-items:center;justify-content:center;
+    font-family:var(--serif);font-size:1.6rem;color:var(--gold);
+    margin:0 auto 28px;position:relative;z-index:1;
+    background:var(--deep3);transition:background 0.3s;
+  }
+  .how-step:hover .step-num{background:rgba(216,194,138,0.1)}
+  .how-step h3{font-family:var(--serif);font-size:1.2rem;font-weight:400;margin-bottom:10px}
+  .how-step p{color:var(--text-muted);font-size:0.8rem;line-height:1.7}
+
+  /* ─── TESTIMONIALS ─── */
+  .testimonials-section{background:linear-gradient(180deg,transparent,rgba(167,154,214,0.04),transparent)}
+  .reviews-carousel{
+    max-width:900px;margin:0 auto;position:relative;overflow:hidden;
+  }
+  .reviews-track{
+    display:flex;transition:transform 0.6s cubic-bezier(0.77,0,0.18,1);
+  }
+  .review-card{
+    min-width:100%;padding:56px 64px;
+    background:var(--glass);border:1px solid var(--glass-border);
+    text-align:center;border-radius:2px;
+  }
+  .review-stars{color:var(--gold);font-size:1rem;letter-spacing:4px;margin-bottom:28px}
+  .review-text{
+    font-family:var(--serif);font-size:clamp(1.1rem,2.5vw,1.4rem);
+    font-weight:300;line-height:1.7;color:var(--ivory);
+    font-style:italic;margin-bottom:32px;
+  }
+  .review-author{font-size:0.75rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold)}
+  .review-sub{font-size:0.75rem;color:var(--text-muted);margin-top:4px}
+  .carousel-controls{display:flex;justify-content:center;gap:12px;margin-top:32px}
+  .carousel-dot{
+    width:6px;height:6px;border-radius:50%;
+    background:var(--text-muted);border:none;cursor:none;
+    transition:background 0.3s,width 0.3s;
+  }
+  .carousel-dot.active{background:var(--gold);width:24px;border-radius:3px}
+
+  /* ─── FAQ ─── */
+  .faq-list{max-width:760px;margin:0 auto}
+  .faq-item{border-bottom:1px solid var(--glass-border)}
+  .faq-q{
+    width:100%;padding:24px 0;background:none;border:none;
+    color:var(--ivory);font-family:var(--sans);font-size:0.95rem;
+    font-weight:400;text-align:left;cursor:none;
+    display:flex;justify-content:space-between;align-items:center;gap:16px;
+    transition:color 0.3s;
+  }
+  .faq-q:hover{color:var(--gold)}
+  .faq-icon{font-size:1.2rem;color:var(--gold);transition:transform 0.3s;flex-shrink:0}
+  .faq-item.open .faq-icon{transform:rotate(45deg)}
+  .faq-a{
+    overflow:hidden;max-height:0;transition:max-height 0.4s ease,padding 0.4s;
+    color:var(--text-muted);font-size:0.85rem;line-height:1.8;padding:0;
+  }
+  .faq-item.open .faq-a{max-height:200px;padding-bottom:24px}
+
+  /* ─── CTA ─── */
+  .cta-section{
+    text-align:center;padding:160px 5%;
+    background:radial-gradient(ellipse at 50% 50%,rgba(167,154,214,0.08),transparent 60%);
+    position:relative;overflow:hidden;
+  }
+  .cta-moon{
+    position:absolute;top:50%;left:50%;
+    transform:translate(-50%,-50%);
+    width:400px;height:400px;border-radius:50%;
+    border:1px solid rgba(216,194,138,0.08);
+    animation:ringPulse 5s ease-in-out infinite;
+    pointer-events:none;
+  }
+  .cta-moon::after{
+    content:'';position:absolute;inset:-60px;border-radius:50%;
+    border:1px solid rgba(216,194,138,0.04);
+    animation:ringPulse 5s ease-in-out 1.5s infinite;
+  }
+  .cta-section h2{
+    font-family:var(--serif);font-size:clamp(2.5rem,6vw,5rem);
+    font-weight:300;line-height:1.15;margin-bottom:20px;
+  }
+  .cta-section h2 em{color:var(--gold);font-style:italic;display:block}
+  .cta-section p{color:var(--text-muted);font-size:0.95rem;max-width:480px;margin:0 auto 48px;line-height:1.8}
+
+  /* ─── INNER PAGES ─── */
+  .page-hero{
+    padding:160px 5% 80px;text-align:center;
+    background:radial-gradient(ellipse at 50% 0%,rgba(167,154,214,0.08),transparent 50%);
+    border-bottom:1px solid var(--glass-border);
+  }
+  .page-hero h1{
+    font-family:var(--serif);font-size:clamp(2.5rem,6vw,4.5rem);
+    font-weight:300;margin-bottom:16px;
+  }
+  .page-hero h1 em{color:var(--gold);font-style:italic}
+  .page-hero p{color:var(--text-muted);font-size:0.95rem;max-width:500px;margin:0 auto}
+  .page-content{max-width:960px;margin:0 auto;padding:80px 5%}
+
+  /* ─── PRODUCTS PAGE ─── */
+  .filter-bar{
+    display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:56px;
+  }
+  .filter-btn{
+    padding:8px 24px;background:transparent;border:1px solid var(--glass-border);
+    color:var(--text-muted);font-family:var(--sans);font-size:0.75rem;
+    letter-spacing:0.1em;text-transform:uppercase;cursor:none;
+    transition:all 0.3s;border-radius:1px;
+  }
+  .filter-btn.active,.filter-btn:hover{border-color:var(--gold);color:var(--gold);background:rgba(216,194,138,0.06)}
+
+  /* ─── PRODUCT DETAIL ─── */
+  .product-detail{
+    display:grid;grid-template-columns:1fr 1fr;
+    gap:80px;max-width:1200px;margin:0 auto;padding:80px 5%;
+    align-items:start;
+  }
+  .detail-img{
+    aspect-ratio:4/5;background:linear-gradient(135deg,var(--deep2),var(--deep3));
+    border:1px solid var(--glass-border);display:flex;align-items:center;
+    justify-content:center;font-size:8rem;position:sticky;top:100px;
+    border-radius:2px;overflow:hidden;
+  }
+  .detail-eyebrow{font-size:0.65rem;letter-spacing:0.3em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+  .detail-title{font-family:var(--serif);font-size:clamp(2rem,4vw,3rem);font-weight:300;margin-bottom:20px;line-height:1.15}
+  .detail-price{font-family:var(--serif);font-size:1.4rem;color:var(--gold);margin-bottom:32px}
+  .detail-desc{color:var(--text-muted);font-size:0.9rem;line-height:1.9;margin-bottom:36px}
+  .detail-features{list-style:none;margin-bottom:40px}
+  .detail-features li{
+    padding:12px 0;border-bottom:1px solid var(--glass-border);
+    color:var(--text-muted);font-size:0.85rem;display:flex;align-items:center;gap:12px;
+  }
+  .detail-features li::before{content:'✦';color:var(--gold);font-size:0.6rem}
+  .detail-btn{
+    width:100%;padding:18px;background:var(--gold);color:var(--deep3);
+    border:none;font-family:var(--sans);font-size:0.78rem;letter-spacing:0.15em;
+    text-transform:uppercase;cursor:none;transition:background 0.3s,transform 0.2s;
+    display:flex;align-items:center;justify-content:center;gap:12px;
+    border-radius:1px;text-decoration:none;font-weight:500;margin-bottom:16px;
+  }
+  .detail-btn:hover{background:var(--gold-light);transform:translateY(-2px)}
+  .detail-note{font-size:0.75rem;color:var(--text-muted);text-align:center;line-height:1.6}
+
+  /* ─── ABOUT ─── */
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center;margin-bottom:80px}
+  .about-visual{
+    aspect-ratio:1;background:radial-gradient(circle at 50% 50%,rgba(216,194,138,0.1),transparent 60%);
+    border:1px solid var(--glass-border);display:flex;align-items:center;
+    justify-content:center;font-size:10rem;border-radius:50%;
+  }
+  .about-text h2{font-family:var(--serif);font-size:clamp(1.8rem,3.5vw,2.8rem);font-weight:300;margin-bottom:24px;line-height:1.2}
+  .about-text h2 em{color:var(--gold);font-style:italic}
+  .about-text p{color:var(--text-muted);font-size:0.9rem;line-height:1.9;margin-bottom:16px}
+  .values-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .value-item{
+    padding:32px;background:var(--glass);border:1px solid var(--glass-border);
+    text-align:center;border-radius:2px;transition:border-color 0.3s;
+  }
+  .value-item:hover{border-color:rgba(216,194,138,0.3)}
+  .value-icon{font-size:2rem;margin-bottom:16px;display:block}
+  .value-item h4{font-family:var(--serif);font-size:1.1rem;margin-bottom:8px}
+  .value-item p{color:var(--text-muted);font-size:0.8rem;line-height:1.7}
+
+  /* ─── CONTACT ─── */
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start}
+  .contact-info h3{font-family:var(--serif);font-size:1.8rem;font-weight:300;margin-bottom:24px}
+  .contact-info h3 em{color:var(--gold);font-style:italic}
+  .contact-info p{color:var(--text-muted);font-size:0.9rem;line-height:1.8;margin-bottom:32px}
+  .contact-items{display:flex;flex-direction:column;gap:20px}
+  .contact-item{display:flex;align-items:flex-start;gap:16px}
+  .contact-item-icon{
+    width:44px;height:44px;border-radius:50%;
+    border:1px solid var(--glass-border);flex-shrink:0;
+    display:flex;align-items:center;justify-content:center;font-size:1.1rem;
+  }
+  .contact-item-text strong{display:block;font-size:0.75rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--gold);margin-bottom:4px}
+  .contact-item-text span{font-size:0.85rem;color:var(--text-muted)}
+  .contact-form{display:flex;flex-direction:column;gap:20px}
+  .form-group{display:flex;flex-direction:column;gap:8px}
+  .form-group label{font-size:0.7rem;letter-spacing:0.15em;text-transform:uppercase;color:var(--gold)}
+  .form-group input,
+  .form-group textarea,
+  .form-group select{
+    background:var(--glass);border:1px solid var(--glass-border);
+    color:var(--ivory);font-family:var(--sans);font-size:0.9rem;
+    padding:14px 18px;outline:none;transition:border-color 0.3s;border-radius:1px;
+  }
+  .form-group input:focus,
+  .form-group textarea:focus,
+  .form-group select:focus{border-color:var(--gold)}
+  .form-group textarea{resize:vertical;min-height:120px}
+  .form-group select option{background:var(--deep2)}
+
+  /* ─── LEGAL PAGES ─── */
+  .legal-content{max-width:760px;margin:0 auto;padding:80px 5%}
+  .legal-content h2{font-family:var(--serif);font-size:1.6rem;font-weight:300;margin:40px 0 16px;color:var(--ivory)}
+  .legal-content h2 em{color:var(--gold);font-style:italic}
+  .legal-content p{color:var(--text-muted);font-size:0.9rem;line-height:1.9;margin-bottom:16px}
+  .legal-content ul{list-style:none;margin-bottom:16px}
+  .legal-content ul li{color:var(--text-muted);font-size:0.9rem;line-height:1.9;padding-left:20px;position:relative;margin-bottom:6px}
+  .legal-content ul li::before{content:'✦';position:absolute;left:0;color:var(--gold);font-size:0.6rem;top:5px}
+  .legal-updated{font-size:0.75rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--gold);margin-bottom:40px}
+
+  /* ─── FOOTER ─── */
+  footer{
+    border-top:1px solid var(--glass-border);
+    padding:80px 5% 40px;
+    background:rgba(10,10,20,0.5);
+  }
+  .footer-grid{
+    display:grid;grid-template-columns:2fr 1fr 1fr 1fr;
+    gap:60px;margin-bottom:60px;
+  }
+  .footer-brand .logo{
+    font-family:var(--serif);font-size:1.6rem;font-weight:300;
+    color:var(--ivory);margin-bottom:16px;display:block;
+  }
+  .footer-brand .logo span{color:var(--gold)}
+  .footer-brand p{color:var(--text-muted);font-size:0.85rem;line-height:1.8;margin-bottom:24px}
+  .footer-social{display:flex;gap:12px}
+  .social-link{
+    width:38px;height:38px;border-radius:50%;
+    border:1px solid var(--glass-border);
+    display:flex;align-items:center;justify-content:center;
+    color:var(--text-muted);text-decoration:none;font-size:0.85rem;
+    transition:border-color 0.3s,color 0.3s;
+  }
+  .social-link:hover{border-color:var(--gold);color:var(--gold)}
+  .footer-col h4{
+    font-size:0.65rem;letter-spacing:0.25em;text-transform:uppercase;
+    color:var(--gold);margin-bottom:20px;
+  }
+  .footer-col ul{list-style:none;display:flex;flex-direction:column;gap:10px}
+  .footer-col ul a{
+    color:var(--text-muted);text-decoration:none;font-size:0.85rem;
+    transition:color 0.3s;cursor:none;
+  }
+  .footer-col ul a:hover{color:var(--ivory)}
+  .footer-bottom{
+    border-top:1px solid var(--glass-border);padding-top:32px;
+    display:flex;justify-content:space-between;align-items:center;flex-wrap:gap;gap:16px;
+  }
+  .footer-bottom p{color:var(--text-muted);font-size:0.75rem}
+  .footer-bottom p a{color:var(--gold);text-decoration:none}
+
+  /* ─── WHATSAPP FLOAT ─── */
+  .wa-float{
+    position:fixed;bottom:32px;right:32px;z-index:500;
+    width:60px;height:60px;border-radius:50%;
+    background:#25D366;border:none;cursor:none;
+    display:flex;align-items:center;justify-content:center;
+    box-shadow:0 8px 32px rgba(37,211,102,0.4);
+    transition:transform 0.3s,box-shadow 0.3s;
+    text-decoration:none;
+  }
+  .wa-float:hover{transform:scale(1.1);box-shadow:0 12px 48px rgba(37,211,102,0.5)}
+  .wa-float svg{width:28px;height:28px;fill:white}
+  .wa-tooltip{
+    position:absolute;right:72px;top:50%;transform:translateY(-50%);
+    background:rgba(15,15,35,0.95);border:1px solid var(--glass-border);
+    padding:8px 16px;font-size:0.75rem;white-space:nowrap;
+    border-radius:2px;opacity:0;pointer-events:none;
+    transition:opacity 0.3s;color:var(--ivory);
+  }
+  .wa-float:hover .wa-tooltip{opacity:1}
+
+  /* ─── SCROLL REVEAL ─── */
+  .reveal{opacity:0;transform:translateY(32px);transition:opacity 0.7s ease,transform 0.7s ease}
+  .reveal.visible{opacity:1;transform:none}
+
+  /* ─── INSTAGRAM GRID ─── */
+  .insta-grid{
+    display:grid;grid-template-columns:repeat(6,1fr);gap:4px;
+    max-width:1200px;margin:0 auto;
+  }
+  .insta-item{
+    aspect-ratio:1;background:var(--glass);
+    border:1px solid var(--glass-border);overflow:hidden;
+    display:flex;align-items:center;justify-content:center;
+    font-size:2rem;cursor:none;
+    transition:transform 0.3s,filter 0.3s;
+    position:relative;
+  }
+  .insta-item::after{
+    content:'✦';position:absolute;inset:0;
+    background:rgba(15,15,35,0.7);
+    display:flex;align-items:center;justify-content:center;
+    font-size:1.5rem;color:var(--gold);
+    opacity:0;transition:opacity 0.3s;
+  }
+  .insta-item:hover{transform:scale(0.97)}
+  .insta-item:hover::after{opacity:1}
+
+  /* ─── RESPONSIVE ─── */
+  @media(max-width:1024px){
+    .footer-grid{grid-template-columns:1fr 1fr}
+    .how-steps::before{display:none}
+    .product-detail{grid-template-columns:1fr;gap:48px}
+    .detail-img{position:relative;top:auto;aspect-ratio:16/9}
+    .about-grid{grid-template-columns:1fr}
+    .contact-grid{grid-template-columns:1fr}
+    .values-grid{grid-template-columns:1fr 1fr}
+  }
+  @media(max-width:768px){
+    .nav-links,.nav-cta{display:none}
+    .hamburger{display:flex}
+    .footer-grid{grid-template-columns:1fr}
+    .insta-grid{grid-template-columns:repeat(3,1fr)}
+    .how-steps{flex-direction:column;gap:40px;align-items:center}
+    .how-step{max-width:280px}
+    .values-grid{grid-template-columns:1fr}
+    .review-card{padding:36px 28px}
+    section{padding:80px 5%}
+    .hero-moon{width:80vw;height:80vw}
+  }
+  @media(max-width:480px){
+    .products-grid{grid-template-columns:1fr}
+    .why-grid{grid-template-columns:1fr}
+    .insta-grid{grid-template-columns:repeat(2,1fr)}
+  }
+
+  /* ─── PAGE TRANSITIONS ─── */
+  .page{animation:pageIn 0.5s ease both}
+  @keyframes pageIn{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<!-- CURSOR -->
+<div id="cursor"></div>
+<div id="cursor-trail"></div>
+
+<!-- LOADER -->
+<div id="loader">
+  <div class="loader-moon"></div>
+  <div class="loader-text">Lunestory</div>
+  <div class="loader-bar"><div class="loader-progress"></div></div>
+</div>
+
+<!-- STARS -->
+<canvas id="stars-canvas"></canvas>
+
+<!-- NAV -->
+<nav id="nav">
+  <a href="#" class="nav-logo" onclick="showPage('home')">Lune<span>story</span></a>
+  <ul class="nav-links">
+    <li><a href="#" onclick="showPage('home')">Home</a></li>
+    <li><a href="#" onclick="showPage('products')">Products</a></li>
+    <li><a href="#" onclick="showPage('about')">About</a></li>
+    <li><a href="#" onclick="showPage('faq')">FAQ</a></li>
+    <li><a href="#" onclick="showPage('contact')">Contact</a></li>
+  </ul>
+  <a href="https://wa.me/94751711215?text=Hello%20Lunestory%20Gifts%2C%0AI%20would%20like%20to%20order%3A%0AProduct%3A%20%0ACustomization%20Details%3A%20%0APlease%20guide%20me%20through%20the%20next%20steps." class="nav-cta" target="_blank">Order Now</a>
+  <button class="hamburger" onclick="toggleMobileNav()" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- MOBILE NAV -->
+<div class="mobile-nav" id="mobileNav">
+  <button class="mobile-close" onclick="toggleMobileNav()">✕</button>
+  <a href="#" onclick="showPage('home');toggleMobileNav()">Home</a>
+  <a href="#" onclick="showPage('products');toggleMobileNav()">Products</a>
+  <a href="#" onclick="showPage('about');toggleMobileNav()">About</a>
+  <a href="#" onclick="showPage('faq');toggleMobileNav()">FAQ</a>
+  <a href="#" onclick="showPage('contact');toggleMobileNav()">Contact</a>
+  <a href="#" onclick="showPage('privacy');toggleMobileNav()">Privacy</a>
+  <a href="#" onclick="showPage('terms');toggleMobileNav()">Terms</a>
+</div>
+
+<!-- ══════════════════════════════════════════ PAGE: HOME -->
+<div class="page active" id="page-home">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-moon"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">✦ Luxury Personalized Gifts ✦</p>
+      <h1 class="hero-title">We Turn Your<br><em>Memories</em><br>Into Moonlit Stories</h1>
+      <p class="hero-sub">Bespoke gifts that capture the most precious moments of your life — crafted with love, delivered with wonder.</p>
+      <div class="hero-actions">
+        <a href="#" class="btn-primary" onclick="showPage('products')">Explore Gifts</a>
+        <a href="#" class="btn-ghost" onclick="showPage('about')">Our Story</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US -->
+  <section>
+    <p class="section-eyebrow reveal">Why Choose Lunestory</p>
+    <h2 class="section-title reveal">Gifts That <em>Speak</em> to the Heart</h2>
+    <div class="divider reveal"></div>
+    <p class="section-sub reveal">Every gift we craft is a universe of emotion — built around your unique story, your cherished memories, your love.</p>
+    <div class="why-grid">
+      <div class="why-card reveal">
+        <span class="why-icon">🌙</span>
+        <h3>Deeply Personal</h3>
+        <p>Every piece is uniquely designed around your memories, photos, and story. No templates — only bespoke creation.</p>
+      </div>
+      <div class="why-card reveal">
+        <span class="why-icon">✦</span>
+        <h3>Premium Quality</h3>
+        <p>We use only the finest materials and print technology to ensure your gift is as beautiful as the memories it holds.</p>
+      </div>
+      <div class="why-card reveal">
+        <span class="why-icon">💌</span>
+        <h3>Guided with Love</h3>
+        <p>From first message to delivery, our team is with you every step — making the creation process as magical as the gift itself.</p>
+      </div>
+      <div class="why-card reveal">
+        <span class="why-icon">🎁</span>
+        <h3>Luxury Packaging</h3>
+        <p>Each order arrives in our signature moonlit packaging, ready to gift — no wrapping required.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED PRODUCTS -->
+  <section style="background:radial-gradient(ellipse at 50% 50%,rgba(26,26,46,0.8),transparent)">
+    <p class="section-eyebrow reveal">Featured Gifts</p>
+    <h2 class="section-title reveal">Our <em>Signature</em> Collection</h2>
+    <div class="divider reveal"></div>
+    <p class="section-sub reveal">Three extraordinary ways to immortalize your most treasured moments.</p>
+    <div class="products-grid">
+      <div class="product-card reveal" onclick="showProductDetail('moon')">
+        <div class="product-img">
+          <div class="product-img-inner">🌕</div>
+          <div class="product-badge">Bestseller</div>
+        </div>
+        <div class="product-body">
+          <p class="product-category">Moon Phase Art</p>
+          <h3 class="product-name">Custom Moon Phase Print</h3>
+          <p class="product-desc">A stunning framed artwork showing the exact phase of the moon on your most special date — birthday, anniversary, or first meeting.</p>
+          <p class="product-price">Starting from LKR 3,500 <span>Free delivery</span></p>
+          <a href="https://wa.me/94751711215?text=Hello%20Lunestory%20Gifts%2C%0AI%20would%20like%20to%20order%3A%0AProduct%3A%20Custom%20Moon%20Phase%20Print%0ACustomization%20Details%3A%20%0APlease%20guide%20me%20through%20the%20next%20steps." target="_blank" class="btn-wa" onclick="event.stopPropagation()">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Order on WhatsApp
+          </a>
+        </div>
+      </div>
+      <div class="product-card reveal" onclick="showProductDetail('magazine')">
+        <div class="product-img">
+          <div class="product-img-inner">📖</div>
+          <div class="product-badge">Most Loved</div>
+        </div>
+        <div class="product-body">
+          <p class="product-category">Custom Magazine</p>
+          <h3 class="product-name">Lunestory Custom Magazine</h3>
+          <p class="product-desc">Your love story told in the style of a luxury editorial magazine. Professional design, your photos, your words — a keepsake forever.</p>
+          <p class="product-price">Starting from LKR 5,500 <span>Free delivery</span></p>
+          <a href="https://wa.me/94751711215?text=Hello%20Lunestory%20Gifts%2C%0AI%20would%20like%20to%20order%3A%0AProduct%3A%20Custom%20Magazine%20(Lunestory%20Edition)%0ACustomization%20Details%3A%20%0APlease%20guide%20me%20through%20the%20next%20steps." target="_blank" class="btn-wa" onclick="event.stopPropagation()">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Order on WhatsApp
+          </a>
+        </div>
+      </div>
+      <div class="product-card reveal" onclick="showProductDetail('anime')">
+        <div class="product-img">
+          <div class="product-img-inner">🎌</div>
+        </div>
+        <div class="product-body">
+          <p class="product-category">Anime Story Book</p>
+          <h3 class="product-name">Custom Anime Story Book</h3>
+          <p class="product-desc">Transform you and your loved one into anime characters in a beautiful illustrated story book — the most magical gift imaginable.</p>
+          <p class="product-price">Starting from LKR 7,500 <span>Free delivery</span></p>
+          <a href="https://wa.me/94751711215?text=Hello%20Lunestory%20Gifts%2C%0AI%20would%20like%20to%20order%3A%0AProduct%3A%20Custom%20Anime%20Story%20Book%0ACustomization%20Details%3A%20%0APlease%20guide%20me%20through%20the%20next%20steps." target="_blank" class="btn-wa" onclick="event.stopPropagation()">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Order on WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section>
+    <p class="section-eyebrow reveal">The Process</p>
+    <h2 class="section-title reveal">How It <em>Works</em></h2>
+    <div class="divider reveal"></div>
+    <p class="section-sub reveal">From your first message to your hands holding the final gift — a seamless, magical journey.</p>
+    <div class="how-steps">
+      <div class="how-step reveal">
+        <div class="step-num">01</div>
+        <h3>Choose Your Gift</h3>
+        <p>Browse our collection and select the product that best captures your story.</p>
+      </div>
+      <div class="how-step reveal">
+        <div class="step-num">02</div>
+        <h3>Message Us</h3>
+        <p>Tap "Order on WhatsApp" and share your details, photos, and special date with our team.</p>
+      </div>
+      <div class="how-step reveal">
+        <div class="step-num">03</div>
+        <h3>We Create</h3>
+        <p>Our designers craft your personalized gift with meticulous attention to detail and love.</p>
+      </div>
+      <div class="how-step reveal">
+        <div class="step-num">04</div>
+        <h3>Gift with Joy</h3>
+        <p>Receive your luxury gift, beautifully packaged and ready to create an unforgettable moment.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials-section">
+    <p class="section-eyebrow reveal">Testimonials</p>
+    <h2 class="section-title reveal">Words From Our <em>Moonlit</em> Customers</h2>
+    <div class="divider reveal"></div>
+    <div class="reviews-carousel reveal">
+      <div class="reviews-track" id="reviewsTrack">
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"I ordered the Custom Moon Phase Print for our 3rd anniversary. When my partner saw the exact moon from the night we met, she cried. This is the most thoughtful gift I've ever given."</p>
+          <p class="review-author">Amara & Roshan</p>
+          <p class="review-sub">Anniversary Gift · Moon Phase Print</p>
+        </div>
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"The Lunestory Magazine they made for my parents' 25th anniversary was absolutely breathtaking. Every page told our family story so beautifully. A true heirloom piece."</p>
+          <p class="review-author">Dilini Perera</p>
+          <p class="review-sub">25th Anniversary · Custom Magazine</p>
+        </div>
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"My best friend's Anime Story Book made our whole friend group cry and laugh at the same time. The illustrations were SO us. Lunestory understood our friendship perfectly."</p>
+          <p class="review-author">Tharushi & Sachini</p>
+          <p class="review-sub">Friendship Gift · Anime Story Book</p>
+        </div>
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"From the first WhatsApp message to the final product, the experience was pure luxury. They were patient, creative, and delivered beyond all expectations. Will order again!"</p>
+          <p class="review-author">Kavinda Jayawardena</p>
+          <p class="review-sub">Birthday Gift · Custom Magazine</p>
+        </div>
+      </div>
+      <div class="carousel-controls">
+        <button class="carousel-dot active" onclick="goToReview(0)"></button>
+        <button class="carousel-dot" onclick="goToReview(1)"></button>
+        <button class="carousel-dot" onclick="goToReview(2)"></button>
+        <button class="carousel-dot" onclick="goToReview(3)"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSTAGRAM GALLERY -->
+  <section>
+    <p class="section-eyebrow reveal">@lunestorygifts</p>
+    <h2 class="section-title reveal">Moonlit <em>Moments</em></h2>
+    <div class="divider reveal"></div>
+    <p class="section-sub reveal">Join our growing community of love stories. Follow us for daily inspiration.</p>
+    <div class="insta-grid reveal">
+      <div class="insta-item">🌕</div>
+      <div class="insta-item">💌</div>
+      <div class="insta-item">📖</div>
+      <div class="insta-item">🎌</div>
+      <div class="insta-item">✨</div>
+      <div class="insta-item">🌙</div>
+    </div>
+  </section>
+
+  <!-- FAQ PREVIEW -->
+  <section>
+    <p class="section-eyebrow reveal">Questions</p>
+    <h2 class="section-title reveal">Frequently <em>Asked</em></h2>
+    <div class="divider reveal"></div>
+    <div class="faq-list">
+      <div class="faq-item reveal">
+        <button class="faq-q" onclick="toggleFaq(this)">How long does it take to receive my order? <span class="faq-icon">+</span></button>
+        <p class="faq-a">Most orders are completed within 3–7 business days, depending on the product and customization complexity. We'll keep you updated via WhatsApp throughout the process.</p>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q" onclick="toggleFaq(this)">Do you deliver island-wide in Sri Lanka? <span class="faq-icon">+</span></button>
+        <p class="faq-a">Yes! We deliver to all areas in Sri Lanka. Delivery is free for all orders. International shipping is also available — please inquire via WhatsApp for rates.</p>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q" onclick="toggleFaq(this)">Can I see a preview before the final product? <span class="faq-icon">+</span></button>
+        <p class="faq-a">Absolutely. We share a digital preview via WhatsApp before printing. You can request up to 2 revisions to ensure the gift is perfect.</p>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q" onclick="toggleFaq(this)">How do I pay? <span class="faq-icon">+</span></button>
+        <p class="faq-a">We accept bank transfers, cash on delivery, and online transfers. Payment details will be shared when you place your order via WhatsApp.</p>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:48px">
+      <a href="#" class="btn-ghost reveal" onclick="showPage('faq')">View All Questions</a>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="cta-moon"></div>
+    <div style="position:relative;z-index:2">
+      <p class="section-eyebrow reveal">Begin Your Story</p>
+      <h2 class="reveal">Your Memory<br><em>Deserves to Shine</em></h2>
+      <p class="reveal">Every love story, friendship, and family moment deserves to be immortalized. Let us create something extraordinary for you.</p>
+      <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap" class="reveal">
+        <a href="https://wa.me/94751711215?text=Hello%20Lunestory%20Gifts%2C%0AI%20would%20like%20to%20order%3A%0AProduct%3A%20%0ACustomization%20Details%3A%20%0APlease%20guide%20me%20through%20the%20next%20steps." target="_blank" class="btn-primary">Order on WhatsApp</a>
+        <a href="#" class="btn-ghost" onclick="showPage('products')">Browse Collection</a>
+      </div>
+    </div>
+  </section>
+
+</div><!-- end page-home -->
+
+<!-- ══════════════════════════════════════════ PAGE: PRODUCTS -->
+<div class="page" id="page-products">
+  <div class="page-hero">
+    <p class="section-eyebrow">Our Collection</p>
+    <h1>Gifts That <em>Tell Stories</em></h1>
+    <p>Three extraordinary ways to immortalize the moments that matter most.</p>
+  </div>
+  <div style="padding:80px 5%">
+    <div class="filter-bar">
+      <button class="filter-btn active">All Gifts</button>
+      <button class="filter-btn">Moon Art</button>
+      <button class="filter-btn">Magazines</button>
+      <button class="filter-btn">Story Books</button>
+    </div>
+    <div class="products-grid" style="max-width:1200px;margin:0 auto">
+      <div class="product-card" onclick="showProductDetail('moon')">
+        <div class="product-img">
+          <div class="product-img-inner" style="font-size:6rem">🌕</div>
+          <div class="product-badge">Bestseller</div>
+        </div>
+        <div class="product-body">
+          <p class="product-category">Moon Phase Art</p>
+          <h3 class="product-name">Custom Moon Phase Print</h3>
+          <p class="product-desc">The exact moon on your most special night, rendered in stunning artistic detail. Available in A3, A2, and framed editions.</p>
+          <p class="product-price">From LKR 3,500 <span>+ Free delivery</span></p>
+          <a href="https://wa.me/94751711215?text=Hello%20Lunestory%20Gifts%2C%0AI%20would%20like%20to%20order%3A%0AProduct%3A%20Custom%20Moon%20Phase%20Print%0ACustomization%20Details%3A%20%0APlease%20guide%20me%20through%20the%20next%20steps." target="_blank" class="btn-wa" onclick="event.stopPropagation()">
+            <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Order on WhatsApp
+          </a>
+        </div>
+      </div>
+      <div class="product-card" onclick="showProductDetail('magazine')">
+        <div class="product-img">
+          <div class="product-img-inner" style="font-size:6rem">📖</div>
+          <div class="product-badge">Most Loved</div>
+        </div>
+        <div class="product-body">
+          <p class="product-category">Custom Magazine</p>
+          <h3 class="product-name">Lunestory Custom Magazine</h3>
+          <p class="product-desc">A luxury editorial magazine starring you — with your photos, your story, your milestones. Multiple page options available.</p>
+          <p class="product-price">From LKR 5,500 <span>+ Free delivery</span></p>
+          <a href="https://wa.me/94751711215?text=Hello%20Lunestory%20Gifts%2C%0AI%20would%20like%20to%20order%3A%0AProduct%3A%20Custom%20Magazine%20(Lunestory%20Edition)%0ACustomization%20Details%3A%20%0APlease%20guide%20me%20through%20the%20next%20steps." target="_blank" class="btn-wa" onclick="event.stopPropagation()">
+            <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Order on WhatsApp
+          </a>
+        </div>
+      </div>
+      <div class="product-card" onclick="showProductDetail('anime')">
+        <div class="product-img">
+          <div class="product-img-inner" style="font-size:6rem">🎌</div>
+        </div>
+        <div class="product-body">
+          <p class="product-category">Anime Story Book</p>
+          <h3 class="product-name">Custom Anime Story Book</h3>
+          <p class="product-desc">The most magical gift — your real story turned into an illustrated anime adventure. Custom characters, custom plot, forever memories.</p>
+          <p class="product-price">From LKR 7,500 <span>+ Free delivery</span></p>
+          <a href="https://wa.me/94751711215?text=Hello%20Lunestory%20Gifts%2C%0AI%20would%20like%20to%20order%3A%0AProduct%3A%20Custom%20Anime%20Story%20Book%0ACustomization%20Details%3A%20%0APlease%20guide%20me%20through%20the%20next%20steps." target="_blank" class="btn-wa" onclick="event.stopPropagation()">
+            <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Order on WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════ PAGE: PRODUCT DETAIL -->
+<div class="page" id="page-detail">
+  <div style="padding-top:80px">
+    <div style="padding:24px 5%">
+      <a href="#" onclick="goBack()" style="color:var(--gold);text-decoration:none;font-size:0.8rem;letter-spacing:0.1em;display:inline-flex;align-items:center;gap:8px">
+        ← Back to Products
+      </a>
+    </div>
+    <div class="product-detail" id="productDetailContent">
+      <!-- filled by JS -->
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════ PAGE: ABOUT -->
+<div class="page" id="page-about">
+  <div class="page-hero">
+    <p class="section-eyebrow">Our Story</p>
+    <h1>Born From <em>Love</em></h1>
+    <p>A brand created for those who believe memories deserve to live forever.</p>
+  </div>
+  <div class="page-content">
+    <div class="about-grid">
+      <div class="about-visual">🌙</div>
+      <div class="about-text">
+        <h2>We Believe Every <em>Memory Deserves</em> to Shine</h2>
+        <p>Lunestory Gifts was born from a simple belief — that the most precious things in life are not things at all. They are moments: a first dance, a moonlit conversation, a laugh that changed everything.</p>
+        <p>We created Lunestory to help you hold onto those moments forever. To transform fleeting feelings into tangible, beautiful gifts that tell your story with elegance and emotion.</p>
+        <p>Every product we create is made with intention, artistry, and deep care. We are not a factory — we are storytellers, designers, and dreamers who pour our hearts into every single order.</p>
+      </div>
+    </div>
+    <div class="values-grid">
+      <div class="value-item">
+        <span class="value-icon">🌙</span>
+        <h4>Crafted with Care</h4>
+        <p>Every gift is handcrafted with obsessive attention to detail and a genuine desire to create something extraordinary.</p>
+      </div>
+      <div class="value-item">
+        <span class="value-icon">✦</span>
+        <h4>Emotionally Driven</h4>
+        <p>We design for feelings, not just aesthetics. Every element is chosen to evoke the emotion you want to convey.</p>
+      </div>
+      <div class="value-item">
+        <span class="value-icon">💌</span>
+        <h4>Stories First</h4>
+        <p>Your story is the foundation of everything. We listen deeply before we create anything.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════ PAGE: FAQ -->
+<div class="page" id="page-faq">
+  <div class="page-hero">
+    <p class="section-eyebrow">Help Centre</p>
+    <h1>Frequently <em>Asked</em></h1>
+    <p>Everything you need to know about ordering, delivery, and our products.</p>
+  </div>
+  <div class="page-content">
+    <div class="faq-list">
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">How do I place an order? <span class="faq-icon">+</span></button><p class="faq-a">Simply tap "Order on WhatsApp" on any product page. You'll be connected directly to our team who will guide you through the entire customization process step by step.</p></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">What information do I need to provide? <span class="faq-icon">+</span></button><p class="faq-a">For most products, you'll need to share high-quality photos, a special date, names, and any specific details you'd like included. Our team will guide you with a checklist.</p></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">How long does production take? <span class="faq-icon">+</span></button><p class="faq-a">Production typically takes 3–7 business days depending on product complexity. Rush orders may be available — please inquire via WhatsApp.</p></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Do you deliver island-wide? <span class="faq-icon">+</span></button><p class="faq-a">Yes, we deliver to all areas in Sri Lanka with free delivery on all orders. International orders are also available — please contact us for shipping details.</p></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Can I request revisions? <span class="faq-icon">+</span></button><p class="faq-a">Absolutely. We share a digital proof before printing, and you can request up to 2 revisions at no additional charge. Your complete satisfaction is our priority.</p></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">What payment methods do you accept? <span class="faq-icon">+</span></button><p class="faq-a">We accept bank transfers (all major Sri Lankan banks), online transfers, and cash on delivery for local orders. Payment details are shared when you place your order.</p></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">What if my gift arrives damaged? <span class="faq-icon">+</span></button><p class="faq-a">We package all gifts with premium protective materials. In the rare event of damage during delivery, we will reprint and reship your order at no cost. Please send a photo via WhatsApp within 24 hours of receiving the package.</p></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Can I order for someone overseas? <span class="faq-icon">+</span></button><p class="faq-a">Yes! We offer international shipping. The gift can be delivered directly to your recipient anywhere in the world. Please inquire about international shipping rates via WhatsApp.</p></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Are my photos kept private? <span class="faq-icon">+</span></button><p class="faq-a">Absolutely. Your photos and personal information are used solely for creating your order. We never share or use customer content for any other purpose without explicit consent. See our Privacy Policy for full details.</p></div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════ PAGE: CONTACT -->
+<div class="page" id="page-contact">
+  <div class="page-hero">
+    <p class="section-eyebrow">Get In Touch</p>
+    <h1>Let's Create <em>Together</em></h1>
+    <p>Have a question or ready to begin your moonlit story? We'd love to hear from you.</p>
+  </div>
+  <div class="page-content">
+    <div class="contact-grid">
+      <div>
+        <div class="contact-info">
+          <h3>We're Here to <em>Help</em></h3>
+          <p>Our team is available via WhatsApp 7 days a week. For the fastest response, send us a message directly — we typically respond within 1 hour.</p>
+        </div>
+        <div class="contact-items">
+          <div class="contact-item">
+            <div class="contact-item-icon">💬</div>
+            <div class="contact-item-text">
+              <strong>WhatsApp</strong>
+              <span>+94 75 171 1215</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">📍</div>
+            <div class="contact-item-text">
+              <strong>Based in</strong>
+              <span>Sri Lanka — Delivering Worldwide</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">🕐</div>
+            <div class="contact-item-text">
+              <strong>Working Hours</strong>
+              <span>Mon–Sun · 8am–10pm (Sri Lanka Time)</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">📸</div>
+            <div class="contact-item-text">
+              <strong>Instagram</strong>
+              <span>@lunestorygifts</span>
+            </div>
+          </div>
+        </div>
+        <div style="margin-top:40px">
+          <a href="https://wa.me/94751711215?text=Hello%20Lunestory%20Gifts%2C%0AI%20would%20like%20to%20order%3A%0AProduct%3A%20%0ACustomization%20Details%3A%20%0APlease%20guide%20me%20through%20the%20next%20steps." target="_blank" class="btn-primary" style="display:inline-flex;align-items:center;gap:10px">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Chat on WhatsApp
+          </a>
+        </div>
+      </div>
+      <div class="contact-form">
+        <p style="color:var(--text-muted);font-size:0.85rem;margin-bottom:8px">Send us a quick enquiry</p>
+        <div class="form-group">
+          <label>Your Name</label>
+          <input type="text" placeholder="e.g. Amara Perera">
+        </div>
+        <div class="form-group">
+          <label>WhatsApp Number</label>
+          <input type="tel" placeholder="+94 7X XXX XXXX">
+        </div>
+        <div class="form-group">
+          <label>Product You're Interested In</label>
+          <select>
+            <option>Custom Moon Phase Print</option>
+            <option>Custom Magazine (Lunestory Edition)</option>
+            <option>Custom Anime Story Book</option>
+            <option>Not sure yet</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Tell Us Your Story</label>
+          <textarea placeholder="Share the occasion, who it's for, and any special details..."></textarea>
+        </div>
+        <a href="https://wa.me/94751711215?text=Hello%20Lunestory%20Gifts%2C%0AI%20would%20like%20to%20order%3A%0AProduct%3A%20%0ACustomization%20Details%3A%20%0APlease%20guide%20me%20through%20the%20next%20steps." target="_blank" class="btn-primary" style="text-align:center;justify-content:center;display:flex;align-items:center;gap:10px">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Continue on WhatsApp
+        </a>
+        <p style="font-size:0.75rem;color:var(--text-muted);text-align:center">We respond within 1 hour · 7 days a week</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════ PAGE: PRIVACY -->
+<div class="page" id="page-privacy">
+  <div class="page-hero">
+    <p class="section-eyebrow">Legal</p>
+    <h1>Privacy <em>Policy</em></h1>
+    <p>How we collect, use, and protect your information.</p>
+  </div>
+  <div class="legal-content">
+    <p class="legal-updated">Last updated: January 2025</p>
+    <h2><em>Information</em> We Collect</h2>
+    <p>When you place an order or contact us via WhatsApp, we collect information you voluntarily provide, including your name, contact number, photos shared for customization, and order details.</p>
+    <h2>How We <em>Use</em> Your Information</h2>
+    <p>Your information is used exclusively to fulfill your order, communicate with you regarding your purchase, and improve our products and services.</p>
+    <ul>
+      <li>To create your personalized gift</li>
+      <li>To communicate order updates via WhatsApp</li>
+      <li>To arrange delivery of your order</li>
+      <li>To improve our services and products</li>
+    </ul>
+    <h2>Photo & Content <em>Privacy</em></h2>
+    <p>Photos and personal content you share are used solely for the creation of your order. We will never use your photos for marketing, social media, or any other purpose without your explicit written consent.</p>
+    <h2>Data <em>Security</em></h2>
+    <p>We take reasonable precautions to protect your personal information. Order data is stored securely and access is restricted to authorized team members only.</p>
+    <h2>Third-Party <em>Services</em></h2>
+    <p>Our ordering process uses WhatsApp (Meta). Please review WhatsApp's privacy policy for information on how they handle data transmitted through their platform.</p>
+    <h2>Contact <em>Us</em></h2>
+    <p>If you have any questions about this Privacy Policy, please contact us via WhatsApp at +94 75 171 1215.</p>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════ PAGE: TERMS -->
+<div class="page" id="page-terms">
+  <div class="page-hero">
+    <p class="section-eyebrow">Legal</p>
+    <h1>Terms & <em>Conditions</em></h1>
+    <p>Please read these terms carefully before placing your order.</p>
+  </div>
+  <div class="legal-content">
+    <p class="legal-updated">Last updated: January 2025</p>
+    <h2><em>Acceptance</em> of Terms</h2>
+    <p>By placing an order with Lunestory Gifts, you agree to these terms and conditions in full. If you do not agree, please do not place an order.</p>
+    <h2>Ordering <em>Process</em></h2>
+    <p>All orders are placed via WhatsApp. An order is confirmed once you receive a confirmation message from our team and payment is received.</p>
+    <h2>Customization & <em>Proofs</em></h2>
+    <ul>
+      <li>You will receive a digital proof before printing commences</li>
+      <li>Up to 2 revisions are included free of charge</li>
+      <li>Additional revisions may incur a fee</li>
+      <li>Production begins upon your written approval of the proof</li>
+    </ul>
+    <h2>Payment <em>Terms</em></h2>
+    <p>Payment is required in full before production begins. We accept bank transfers and online payments. Receipts are provided for all transactions.</p>
+    <h2>Delivery <em>Policy</em></h2>
+    <p>We offer free delivery island-wide in Sri Lanka. Estimated delivery times are 3–7 business days for production plus 1–3 days for shipping. International delivery timelines vary.</p>
+    <h2>Cancellation & <em>Refund Policy</em></h2>
+    <p>Orders may be cancelled before proof approval for a full refund. Once production has commenced, cancellations are not accepted. Damaged or incorrect items will be reprinted at no cost.</p>
+    <h2>Intellectual <em>Property</em></h2>
+    <p>All design templates and artwork created by Lunestory Gifts remain our intellectual property. You receive a license to use the final product for personal use only.</p>
+    <h2>Limitation of <em>Liability</em></h2>
+    <p>Lunestory Gifts' liability is limited to the value of your order. We are not responsible for delays caused by third-party courier services.</p>
+    <h2>Contact <em>Us</em></h2>
+    <p>For any queries regarding these terms, contact us via WhatsApp at +94 75 171 1215.</p>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════ FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <span class="logo">Lune<span>story</span></span>
+      <p>We turn your memories into moonlit stories. Luxury personalized gifts crafted with love, designed to last forever.</p>
+      <div class="footer-social">
+        <a href="#" class="social-link" aria-label="Instagram">✦</a>
+        <a href="#" class="social-link" aria-label="Facebook">f</a>
+        <a href="https://wa.me/94751711215" target="_blank" class="social-link" aria-label="WhatsApp">W</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Products</h4>
+      <ul>
+        <li><a href="#" onclick="showProductDetail('moon')">Moon Phase Print</a></li>
+        <li><a href="#" onclick="showProductDetail('magazine')">Custom Magazine</a></li>
+        <li><a href="#" onclick="showProductDetail('anime')">Anime Story Book</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="#" onclick="showPage('about')">About Us</a></li>
+        <li><a href="#" onclick="showPage('faq')">FAQ</a></li>
+        <li><a href="#" onclick="showPage('contact')">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Legal</h4>
+      <ul>
+        <li><a href="#" onclick="showPage('privacy')">Privacy Policy</a></li>
+        <li><a href="#" onclick="showPage('terms')">Terms & Conditions</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Lunestory Gifts. All rights reserved. Made with ✦ in Sri Lanka.</p>
+    <p><a href="#" onclick="showPage('privacy')">Privacy</a> · <a href="#" onclick="showPage('terms')">Terms</a></p>
+  </div>
+</footer>
+
+<!-- WHATSAPP FLOAT -->
+<a href="https://wa.me/94751711215?text=Hello%20Lunestory%20Gifts%2C%0AI%20would%20like%20to%20order%3A%0AProduct%3A%20%0ACustomization%20Details%3A%20%0APlease%20guide%20me%20through%20the%20next%20steps." target="_blank" class="wa-float" aria-label="Order on WhatsApp">
+  <div class="wa-tooltip">Order on WhatsApp</div>
+  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<script>
+// ─── CURSOR
+const cursor = document.getElementById('cursor');
+const trail = document.getElementById('cursor-trail');
+let mx=0,my=0,tx=0,ty=0;
+document.addEventListener('mousemove',e=>{
+  mx=e.clientX;my=e.clientY;
+  cursor.style.left=mx+'px';cursor.style.top=my+'px';
+});
+function animateTrail(){
+  tx+=(mx-tx)*0.12;ty+=(my-ty)*0.12;
+  trail.style.left=tx+'px';trail.style.top=ty+'px';
+  requestAnimationFrame(animateTrail);
+}
+animateTrail();
+document.querySelectorAll('a,button,[class*="card"]').forEach(el=>{
+  el.addEventListener('mouseenter',()=>{cursor.style.width='20px';cursor.style.height='20px'});
+  el.addEventListener('mouseleave',()=>{cursor.style.width='12px';cursor.style.height='12px'});
+});
+
+// ─── LOADER
+window.addEventListener('load',()=>{
+  setTimeout(()=>{document.getElementById('loader').classList.add('hidden')},2200);
+});
+
+// ─── STARS
+const canvas=document.getElementById('stars-canvas');
+const ctx=canvas.getContext('2d');
+let stars=[];
+function resizeCanvas(){canvas.width=window.innerWidth;canvas.height=window.innerHeight}
+function initStars(){
+  stars=[];
+  const n=Math.floor(window.innerWidth*window.innerHeight/3000);
+  for(let i=0;i<n;i++){
+    stars.push({
+      x:Math.random()*canvas.width,y:Math.random()*canvas.height,
+      r:Math.random()*1.2+0.2,
+      o:Math.random()*0.7+0.1,
+      s:Math.random()*0.5+0.2,
+      t:Math.random()*Math.PI*2
+    });
+  }
+}
+function drawStars(){
+  ctx.clearRect(0,0,canvas.width,canvas.height);
+  stars.forEach(s=>{
+    s.t+=0.005*s.s;
+    const op=s.o*(0.7+0.3*Math.sin(s.t));
+    ctx.beginPath();
+    ctx.arc(s.x,s.y,s.r,0,Math.PI*2);
+    ctx.fillStyle=`rgba(216,194,138,${op})`;
+    ctx.fill();
+  });
+  requestAnimationFrame(drawStars);
+}
+resizeCanvas();initStars();drawStars();
+window.addEventListener('resize',()=>{resizeCanvas();initStars()});
+
+// ─── SCROLL NAV
+window.addEventListener('scroll',()=>{
+  document.getElementById('nav').classList.toggle('scrolled',window.scrollY>40);
+  observeReveal();
+});
+
+// ─── REVEAL
+function observeReveal(){
+  document.querySelectorAll('.reveal:not(.visible)').forEach(el=>{
+    const r=el.getBoundingClientRect();
+    if(r.top<window.innerHeight-60){el.classList.add('visible')}
+  });
+}
+setTimeout(observeReveal,300);
+
+// ─── PAGES
+let prevPage='home';
+function showPage(name){
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  const page=document.getElementById('page-'+name);
+  if(page){page.classList.add('active');prevPage=name}
+  window.scrollTo({top:0,behavior:'smooth'});
+  setTimeout(observeReveal,400);
+}
+function goBack(){showPage('products')}
+
+// ─── MOBILE NAV
+function toggleMobileNav(){
+  document.getElementById('mobileNav').classList.toggle('open');
+}
+
+// ─── FAQ
+function toggleFaq(btn){
+  const item=btn.parentElement;
+  const wasOpen=item.classList.contains('open');
+  document.querySelectorAll('.faq-item.open').forEach(i=>i.classList.remove('open'));
+  if(!wasOpen)item.classList.add('open');
+}
+
+// ─── REVIEWS CAROUSEL
+let reviewIdx=0;
+const track=document.getElementById('reviewsTrack');
+function goToReview(i){
+  reviewIdx=i;
+  if(track)track.style.transform=`translateX(-${i*100}%)`;
+  document.querySelectorAll('.carousel-dot').forEach((d,j)=>d.classList.toggle('active',j===i));
+}
+setInterval(()=>goToReview((reviewIdx+1)%4),5000);
+
+// ─── PRODUCT DETAILS DATA
+const products={
+  moon:{
+    emoji:'🌕',name:'Custom Moon Phase Print',category:'Moon Phase Art',
+    price:'From LKR 3,500',wa:'Custom+Moon+Phase+Print',
+    desc:'Capture the exact phase of the moon on the most important night of your life. Whether it was your birthday, your first meeting, your wedding night, or any date that holds magic — we render that precise lunar moment as a stunning work of art.',
+    features:['Exact moon phase from any date in history','Premium matte or glossy print finish','A3 or A2 size options','Framed and unframed editions available','Custom location, date, and dedication text','Gift-ready luxury packaging']
+  },
+  magazine:{
+    emoji:'📖',name:'Custom Magazine — Lunestory Edition',category:'Custom Magazine',
+    price:'From LKR 5,500',wa:'Custom+Magazine+(Lunestory+Edition)',
+    desc:'Imagine holding a luxury magazine where every page tells your story. Your photos styled in stunning editorial layouts. Your love story, your friendship, your family — presented with the elegance and beauty of a high-fashion publication.',
+    features:['12–24 page custom editorial design','Your photos professionally laid out','Custom cover with your names & date','Premium coated magazine paper','Multiple copies available','Delivery island-wide, free']
+  },
+  anime:{
+    emoji:'🎌',name:'Custom Anime Story Book',category:'Anime Story Book',
+    price:'From LKR 7,500',wa:'Custom+Anime+Story+Book',
+    desc:'The most enchanting gift we create — your real story transformed into a full illustrated anime book. Custom-designed characters based on real photos. A plot built around your actual memories. A keepsake unlike anything else in the world.',
+    features:['Custom anime-style character illustrations based on your photos','Full illustrated story based on your relationship','20–30 page hardbound book','Choice of art style and setting','Completely bespoke — no two books alike','Luxury hardcover with gift box packaging']
+  }
+};
+
+function showProductDetail(id){
+  const p=products[id];
+  if(!p)return;
+  document.getElementById('productDetailContent').innerHTML=`
+    <div class="detail-img" style="background:radial-gradient(circle at 40% 40%,rgba(216,194,138,0.12),var(--deep2))">${p.emoji}</div>
+    <div>
+      <p class="detail-eyebrow">${p.category}</p>
+      <h1 class="detail-title">${p.name}</h1>
+      <p class="detail-price">${p.price}</p>
+      <p class="detail-desc">${p.desc}</p>
+      <ul class="detail-features">${p.features.map(f=>`<li>${f}</li>`).join('')}</ul>
+      <a href="https://wa.me/94751711215?text=Hello%20Lunestory%20Gifts%2C%0AI%20would%20like%20to%20order%3A%0AProduct%3A%20${p.wa}%0ACustomization%20Details%3A%20%0APlease%20guide%20me%20through%20the%20next%20steps." target="_blank" class="detail-btn">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Order on WhatsApp — It's Free to Enquire
+      </a>
+      <p class="detail-note">No upfront payment required to enquire · Our team will guide you every step of the way</p>
+    </div>
+  `;
+  showPage('detail');
+}
+
+// ─── FILTER BUTTONS (visual only)
+document.querySelectorAll('.filter-btn').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    document.querySelectorAll('.filter-btn').forEach(b=>b.classList.remove('active'));
+    btn.classList.add('active');
+  });
+});
+</script>
+</body>
+</html>
